@@ -1,0 +1,40 @@
+.summary-card {
+  width: 320px;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 14px;
+  padding: 28px;
+  height: fit-content;
+}
+
+.summary-card h2 {
+  margin-bottom: 24px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.total {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.checkout-main-btn {
+  width: 100%;
+  margin-top: 24px;
+  border: none;
+  padding: 14px;
+  border-radius: 12px;
+  background: #d97706;
+  color: white;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+  .summary-card {
+    width: 100%;
+  }
+}

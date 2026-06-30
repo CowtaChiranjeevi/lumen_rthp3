@@ -1,0 +1,19 @@
+.footer {
+  margin-top: 70px;
+  padding: 25px 40px;
+  border-top: 1px solid #e5e5e5;
+
+  display: flex;
+  justify-content: space-between;
+
+  color: #888;
+  font-size: 14px;
+}
+
+@media screen and (max-width: 768px) {
+  .footer {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}

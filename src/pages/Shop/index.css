@@ -1,0 +1,19 @@
+.shop-container {
+  display: flex;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.products-section {
+  flex: 1;
+}
+
+.products-section p {
+  margin-bottom: 25px;
+}
+
+@media screen and (max-width: 768px) {
+  .shop-container {
+    flex-direction: column;
+  }
+}

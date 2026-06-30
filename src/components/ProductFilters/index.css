@@ -1,0 +1,48 @@
+.filters-container {
+  width: 250px;
+  min-width: 250px;
+}
+
+.filter-group {
+  margin-bottom: 36px;
+}
+
+.filter-group h4 {
+  margin-bottom: 14px;
+  font-size: 14px;
+}
+
+.filter-group input[type='text'] {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.filter-group label {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.filter-group select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.clear-btn {
+  border: none;
+  background: transparent;
+  color: #d97706;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+@media screen and (max-width: 768px) {
+  .filters-container {
+    width: 100%;
+    margin-bottom: 30px;
+  }
+}

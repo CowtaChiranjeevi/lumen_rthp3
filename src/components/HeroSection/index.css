@@ -1,0 +1,46 @@
+.hero {
+  background: linear-gradient(
+    90deg,
+    #fca311,
+    #f72585
+  );
+
+  padding: 80px 60px;
+  color: white;
+  border-radius: 12px;
+  margin-top: 30px;
+}
+
+.hero-subtitle {
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 24px;
+}
+
+.hero-text {
+  max-width: 500px;
+  line-height: 1.6;
+}
+
+.hero-btn {
+  margin-top: 30px;
+  padding: 14px 28px;
+  border-radius: 30px;
+  border: none;
+  background: white;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+  .hero {
+    padding: 40px 24px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+}

@@ -1,0 +1,25 @@
+.cart-page {
+  display: flex;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.cart-items {
+  flex: 1;
+}
+
+.empty-cart {
+  margin-top: 80px;
+  text-align: center;
+}
+
+.empty-cart a {
+  color: #d97706;
+  text-decoration: none;
+}
+
+@media screen and (max-width: 768px) {
+  .cart-page {
+    flex-direction: column;
+  }
+}
